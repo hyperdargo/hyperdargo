@@ -1,20 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=140&section=header&text=Ankit%20Gupta&fontSize=35&fontColor=ffffff&fontAlignY=40" alt="Ankit Gupta Header" width="100%" />
-  <a href="https://github.com/hyperdargo/hyperdargo" style="display: block; margin-top: -15px;">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:22d3ee,100:10b981&height=150&section=header&text=Ankit%20Gupta&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Cybersecurity%20Researcher&descSize=14&descAlignY=60&animation=fadeIn" alt="Ankit Gupta" width="100%" />
+  <a href="https://github.com/hyperdargo/hyperdargo">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hyperdargo/hyperdargo/main/assets/dark.svg?v=6">
-      <img alt="GitHub Profile README" src="https://raw.githubusercontent.com/hyperdargo/hyperdargo/main/assets/light.svg?v=6" width="100%">
+      <img alt="Ankit Gupta: profile card" src="https://raw.githubusercontent.com/hyperdargo/hyperdargo/main/assets/light.svg?v=6" width="100%">
     </picture>
   </a>
 </div>
 
 <p align="center">
-  <a href="https://softwarica.edu.np/"><img src="https://img.shields.io/badge/Degree-BSc%20CS%20%26%20Cybersecurity-7c3aed?style=flat-square&logo=academia&logoColor=white" alt="Academic" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+secure+products+end+to+end;Breaking+them+to+make+them+stronger;Discord+bots+%E2%80%A2+Minecraft+plugins+%E2%80%A2+AI+gateways;Rust%2C+TypeScript%2C+Python%2C+Java%2C+Kotlin" alt="Typing intro" /></a>
+</p>
+
+<p align="center">
+  <a href="https://softwarica.edu.np/"><img src="https://img.shields.io/badge/Degree-BSc%20CS%20%26%20Cybersecurity-7c3aed?style=flat-square&logo=academia&logoColor=white" alt="Degree" /></a>
   <img src="https://img.shields.io/badge/Location-Damak%208%2C%20Jhapa-bd00ff?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <a href="https://ankitgupta.com.np"><img src="https://img.shields.io/badge/Portfolio-ankitgupta.com.np-00ff66?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/dargotamber/"><img src="https://img.shields.io/badge/LinkedIn-Connect-00f0ff?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/dargotamber/"><img src="https://img.shields.io/badge/LinkedIn-Connect-00a0dc?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:email@ankitgupta.com.np"><img src="https://img.shields.io/badge/Email-Contact-d14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/hyperdargo"><img src="https://img.shields.io/badge/GitHub-hyperdargo-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
@@ -25,202 +28,133 @@
 
 ---
 
-## 🚀 About Section
+## 🚀 About
 
-I am a **Full-Stack Developer** and **Cybersecurity Researcher** focusing on backend integrity, proctoring architectures, and generative AI agents. My practice targets building secure products while auditing software configurations for security vulnerabilities. I balance web application architecture, system automation scripting, and microservices with a defense-in-depth engineering mindset.
+I'm a **Full-Stack Developer** and **Cybersecurity Researcher** working on backend integrity, proctoring architectures and generative-AI agents. I build products with a defense-in-depth mindset, then audit them like an attacker would: web apps, automation, microservices, Minecraft plugins and Discord bots.
 
-### 🎯 Open To
-- **Advanced Pentesting Audits** — System vulnerability reviews and report writing.
-- **Microservices Engineering** — Multi-guild bots, asynchronous stream pipelines, APIs.
-- **Collaborative Research** — Deep ML/LLM system integrations and automation.
+<table>
+  <tr>
+    <td valign="top" width="33%">
 
----
+**🛡️ Pentesting audits**<br>
+<sub>Vulnerability reviews and clear, fixable reports.</sub>
 
-## 🛠️ Tech Stack & Cybersecurity Arsenal
+</td>
+    <td valign="top" width="33%">
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,nodejs,go,c,react,nextjs,tailwind,docker,postgres,nginx,cloudflare,git,figma,linux,bash" alt="Tech Stack Icons" />
-  </a>
-</p>
+**⚙️ Microservices**<br>
+<sub>Multi-guild bots, async stream pipelines, APIs and gateways.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Ethical%20Hacking-00FF66?style=for-the-badge&logo=kali-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00F0FF?style=for-the-badge&logo=shield&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Penetration%20Testing-BD00FF?style=for-the-badge&logo=securityscorecard&logoColor=white" />
-</p>
+</td>
+    <td valign="top" width="33%">
 
-### 💻 System Platforms & DevOps
-- **OS Environments:** `Kali Linux` `Ubuntu` `Windows Server` `Debian`
-- **Infrastructure Layers:** `Docker` `Nginx` `Pterodactyl` `cPanel` `Cloudflare`
+**🧠 AI research**<br>
+<sub>LLM integrations, agents and automation you can trust.</sub>
 
-
-
-## 🔥 Featured Projects
-
-<div align="center" style="margin-bottom: 25px;">
-  <img src="https://img.shields.io/badge/Discord_Bots-2-blue?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Bots" />
-  <img src="https://img.shields.io/badge/Cybersecurity_Tools-1-red?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Security Tools" />
-  <img src="https://img.shields.io/badge/Web_Development-2-green?style=for-the-badge&logo=html5&logoColor=white" alt="Web Dev" />
-</div>
-
-<table style="width: 100%; border-collapse: collapse; border: none; background: transparent;">
-  <tr style="border: none;">
-    <!-- Project 1: DTEmpire v2 -->
-    <td width="50%" valign="top" style="padding: 10px; border: none;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; padding: 20px; border-left: 4px solid #5865F2; min-height: 250px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 style="margin-top: 0; color: #FFFFFF; font-size: 18px;">🤖 DTEmpire v2</h3>
-          <p style="color: #cbd5e1; font-weight: bold; font-size: 13px; margin: 4px 0 8px 0;">Discord Bot &amp; Automation Engine</p>
-          <div style="margin: 8px 0; display: flex; gap: 4px; flex-wrap: wrap;">
-            <img src="https://img.shields.io/badge/Version-2.6.9-blue" alt="Version">
-            <img src="https://img.shields.io/badge/Commands-54+-green" alt="Commands">
-            <img src="https://img.shields.io/badge/Node-18.x-brightgreen" alt="Node.js">
-          </div>
-          <p style="color: #94a3b8; font-size: 12px; line-height: 1.5; margin: 8px 0 15px 0;">AI Chat/Image/Video • Advanced Moderation • Economy • Music Player • Ticket System • Auto-Rooms • YouTube Alerts</p>
-        </div>
-        <div style="margin-top: auto;">
-          <a href="https://github.com/hyperdargo/DTEmpire-v2" target="_blank">
-            <img src="https://img.shields.io/badge/📂_Repo-black?style=for-the-badge&logo=github" alt="GitHub Repo">
-          </a>
-          <a href="https://dsc.gg/dtempirev2" target="_blank">
-            <img src="https://img.shields.io/badge/🤖_Invite-5865F2?style=for-the-badge&logo=discord" alt="Invite">
-          </a>
-        </div>
-      </div>
-    </td>
-    <!-- Project 2: DTEmpire Music Bot -->
-    <td width="50%" valign="top" style="padding: 10px; border: none;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; padding: 20px; border-left: 4px solid #FF0000; min-height: 250px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 style="margin-top: 0; color: #FFFFFF; font-size: 18px;">🎵 DTEmpire Music</h3>
-          <p style="color: #cbd5e1; font-weight: bold; font-size: 13px; margin: 4px 0 8px 0;">High-Quality Music Player</p>
-          <div style="margin: 8px 0; display: flex; gap: 4px; flex-wrap: wrap;">
-            <img src="https://img.shields.io/badge/Platform-YouTube-red" alt="YouTube">
-            <img src="https://img.shields.io/badge/Platform-Spotify-green" alt="Spotify">
-            <img src="https://img.shields.io/badge/Audio-Lossless-blue" alt="Audio">
-          </div>
-          <p style="color: #94a3b8; font-size: 12px; line-height: 1.5; margin: 8px 0 15px 0;">YouTube &amp; Spotify Support • Queue Management • Volume Control • Shuffle/Loop Modes • 24/7 Voice Channel Uptime</p>
-        </div>
-        <div style="margin-top: auto;">
-          <a href="https://github.com/hyperdargo/Discord-Music-Bot" target="_blank">
-            <img src="https://img.shields.io/badge/🎵_Source-black?style=for-the-badge&logo=github" alt="GitHub">
-          </a>
-          <a href="https://dsc.gg/dtempire-music" target="_blank">
-            <img src="https://img.shields.io/badge/🤖_Invite-5865F2?style=for-the-badge&logo=discord" alt="Invite">
-          </a>
-        </div>
-      </div>
-    </td>
-  </tr>
-  <tr style="border: none;">
-    <!-- Project 3: Asura Proctoring Anti-Cheat -->
-    <td width="50%" valign="top" style="padding: 10px; border: none;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; padding: 20px; border-left: 4px solid #BD00FF; min-height: 250px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 style="margin-top: 0; color: #FFFFFF; font-size: 18px;">🛡️ Asura Anti-Cheat</h3>
-          <p style="color: #cbd5e1; font-weight: bold; font-size: 13px; margin: 4px 0 8px 0;">AI Exam Integrity Platform</p>
-          <div style="margin: 8px 0; display: flex; gap: 4px; flex-wrap: wrap;">
-            <img src="https://img.shields.io/badge/Stack-Flask_/_Socket.IO-purple" alt="Stack">
-            <img src="https://img.shields.io/badge/Security-OS_Audit-red" alt="Security">
-            <img src="https://img.shields.io/badge/Agent-Win32-blue" alt="Agent">
-          </div>
-          <p style="color: #94a3b8; font-size: 12px; line-height: 1.5; margin: 8px 0 15px 0;">DevTools Blocking • Viewport Hooking • Real-time WebSocket violation streaming • Win32 background process tracking</p>
-        </div>
-        <div style="margin-top: auto;">
-          <a href="https://github.com/hyperdargo/Asura-Anti-Cheat" target="_blank">
-            <img src="https://img.shields.io/badge/📂_Repo-black?style=for-the-badge&logo=github" alt="GitHub Repo">
-          </a>
-        </div>
-      </div>
-    </td>
-    <!-- Project 4: DTEmpire AI Chat Bot -->
-    <td width="50%" valign="top" style="padding: 10px; border: none;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; padding: 20px; border-left: 4px solid #A78BFA; min-height: 250px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 style="margin-top: 0; color: #FFFFFF; font-size: 18px;">🧠 DTEmpire AI Chat Bot</h3>
-          <p style="color: #cbd5e1; font-weight: bold; font-size: 13px; margin: 4px 0 8px 0;">Discord &amp; Minecraft AI Companion</p>
-          <div style="margin: 8px 0; display: flex; gap: 4px; flex-wrap: wrap;">
-            <img src="https://img.shields.io/badge/Stack-Node_/_Express-blue" alt="Stack">
-            <img src="https://img.shields.io/badge/AI-Pollinations-purple" alt="AI">
-            <img src="https://img.shields.io/badge/Memory-SQLite-00f0ff" alt="Memory">
-          </div>
-          <p style="color: #94a3b8; font-size: 12px; line-height: 1.5; margin: 8px 0 15px 0;">OpenAI-compatible routing (OpenRouter, Groq) • Per-user memory storage • DiscordSRV Minecraft chat hooks</p>
-        </div>
-        <div style="margin-top: auto;">
-          <a href="https://github.com/hyperdargo/DTEmpire-Ai-Chat-Bot" target="_blank">
-            <img src="https://img.shields.io/badge/💻_Code-black?style=for-the-badge&logo=github" alt="GitHub">
-          </a>
-          <a href="https://discord.com/oauth2/authorize?client_id=1454372361485684870" target="_blank">
-            <img src="https://img.shields.io/badge/🤖_Invite-A78BFA?style=for-the-badge&logo=discord" alt="Invite">
-          </a>
-        </div>
-      </div>
-    </td>
-  </tr>
-  <tr style="border: none;">
-    <!-- Project 5: Alluva Private Player -->
-    <td colspan="2" valign="top" style="padding: 10px; border: none;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; padding: 20px; border-left: 4px solid #00F0FF; min-height: 220px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 style="margin-top: 0; color: #FFFFFF; font-size: 18px;">🎬 Alluva Private Media Player</h3>
-          <p style="color: #cbd5e1; font-weight: bold; font-size: 13px; margin: 4px 0 8px 0;">Unified Multi-source torrent Streaming Client</p>
-          <div style="margin: 8px 0; display: flex; gap: 4px; flex-wrap: wrap;">
-            <img src="https://img.shields.io/badge/Backend-Node.js_/_Express-blue" alt="Backend">
-            <img src="https://img.shields.io/badge/Scraping-Torznab_/_Prowlarr-orange" alt="Scraping">
-            <img src="https://img.shields.io/badge/Metadata-AniList_/_TMDB-purple" alt="Metadata">
-          </div>
-          <p style="color: #94a3b8; font-size: 12px; line-height: 1.5; margin: 8px 0 15px 0;">Prowlarr search indexer scraping • Glassmorphic navigation UI • VLC native stream linking • Automated catalog management</p>
-        </div>
-        <div style="margin-top: auto;">
-          <a href="https://github.com/hyperdargo/Alluva" target="_blank">
-            <img src="https://img.shields.io/badge/📂_Repository-View_on_GitHub-black?style=for-the-badge&logo=github" alt="GitHub Repo">
-          </a>
-        </div>
-      </div>
-    </td>
+</td>
   </tr>
 </table>
 
+---
 
+## 🔥 What I'm shipping
+
+<sub>Newest first. Every card opens the project.</sub>
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/hyperdargo/DTGym"><img src="assets/cards/dtgym.svg" alt="DTGym: AI gym platform" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/hyperdargo/PeriCore"><img src="assets/cards/pericore.svg" alt="PeriCore: one hub for every peripheral" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://adventure.ankitgupta.com.np/"><img src="assets/cards/adventure.svg" alt="DTEmpire Adventure: multiplayer card RPG" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/hyperdargo/ClaudeSkillAndPluginsWithMasterPrompt"><img src="assets/cards/claudeskills.svg" alt="Claude Skills and Master Prompt" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/hyperdargo/SwitchForge"><img src="assets/cards/switchforge.svg" alt="SwitchForge: OpenAI-compatible model gateway" width="100%"></a></td>
+    <td width="50%"><a href="https://disasteralert.ankitgupta.com.np"><img src="assets/cards/disaster.svg" alt="Nature Disaster Alert: live early-warning map" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/hyperdargo/DTEmpireAiPlugin"><img src="assets/cards/aiplugin.svg" alt="DTEmpire AI Plugin: game master and anti-cheat" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/hyperdargo/Homeserver-OPS"><img src="assets/cards/homeserver.svg" alt="Homeserver Ops: homelab control center" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/hyperdargo/DTEmpire-v2"><img src="assets/cards/dtempire.svg" alt="DTEmpire v2: Discord bot" width="100%"></a></td>
+    <td width="50%"><a href="https://alluva.ankitgupta.com.np"><img src="assets/cards/alluva.svg" alt="Alluva: movies, TV and anime" width="100%"></a></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🧰 More builds</b> &nbsp;<sub>games, bots, tools and sites</sub></summary>
+<br>
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| 🃏 **UNO** | Real-time UNO for 2–10 players with bots: Normal, No Mercy and Flip | [Play](https://uno.ankitgupta.com.np) · [Code](https://github.com/hyperdargo/UNO) |
+| ⛏️ **WarmBrew SMP** | Site for a vanilla anarchy Minecraft server, with a scroll-scrubbed pixel hero and live status | [Visit](https://minecraft.ankitgupta.com.np/) · [Code](https://github.com/hyperdargo/WarmBrew-SMP) |
+| 🎵 **DTEmpire Music** | Discord music bot: YouTube & Spotify, queues, loop and shuffle | [Invite](https://dsc.gg/dtempire-music) · [Code](https://github.com/hyperdargo/Discord-Music-Bot) |
+| 🧠 **DTEmpire AI Chat Bot** | Discord + Minecraft AI companion with per-user memory | [Invite](https://discord.com/oauth2/authorize?client_id=1454372361485684870) · [Code](https://github.com/hyperdargo/DTEmpire-Ai-Chat-Bot) |
+| 🛡️ **Asura Anti-Cheat** | Client-side integrity agent for online exams (Flask, Socket.IO, Win32) | <sub>private repo</sub> |
+| 📡 **Live Monitor** | Uptime monitor for game servers, services and websites | [Code](https://github.com/hyperdargo/Live-Monitor) |
+| 🔐 **CryptoChatSecure** | PKI-based encrypted chat with digital signatures | [Code](https://github.com/hyperdargo/CryptoChatSecure) |
+| 🚩 **Discord CTF Bot** | Capture-the-flag challenge bot for Discord | [Code](https://github.com/hyperdargo/Discord-CTF-Bot) |
+| 🕵️ **Steganography & Geolocation** | Small Python security tools | [Stego](https://github.com/hyperdargo/Steganography-Tool) · [Geo](https://github.com/hyperdargo/Geolocation) |
+
+</details>
 
 ---
 
-## 🏆 Achievements Section
+## 🛠️ Tech stack & security arsenal
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,rust,java,kotlin,go,c,nodejs,react,nextjs,vite,tailwind,threejs,flask,prisma&perline=8" alt="Languages and frameworks" />
+    <br>
+    <img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,docker,nginx,cloudflare,linux,kali,ubuntu,debian,bash,powershell,git,github,githubactions,figma&perline=8" alt="Infrastructure and tools" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Ethical%20Hacking-00FF66?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Ethical hacking" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00F0FF?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Focus-Penetration%20Testing-BD00FF?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Penetration testing" />
+</p>
+
+| | |
+| --- | --- |
+| **OS environments** | `Kali Linux` `Ubuntu` `Debian` `Windows Server` |
+| **Infrastructure** | `Docker` `Nginx` `Pterodactyl` `cPanel` `Cloudflare` |
+| **AI tooling** | `Claude Code` `Hermes` `OpenAI-compatible gateways` |
+
+---
+
+## 🏆 Achievements
 
 | Recognition | Details |
 | :--- | :--- |
-| **Cisco Networking Academy** | Cybersecurity Foundations and Endpoints security configurations |
-| **99.9% Service Uptime** | Managed system availability across 4 Minecraft servers and Discord nodes |
-| **Pentesting Milestones** | Resolved 30+ machines on HackTheBox and TryHackMe CTF sandboxes |
+| **Cisco Networking Academy** | Cybersecurity foundations and endpoint security configuration |
+| **99.9% service uptime** | Kept 4 Minecraft servers and Discord nodes available |
+| **Pentesting milestones** | 30+ machines solved on HackTheBox and TryHackMe |
 
----
-
-## 📜 Certifications Section
+## 📜 Certifications
 
 <p align="center">
-  <a href="https://www.credly.com/users/ankit-gupta.43ab5b64" target="_blank">
-    <img src="https://img.shields.io/badge/API_Security-Fundamentals_--_Credly-red?style=for-the-badge&logo=credly&logoColor=white" alt="API Security Fundamentals" />
-  </a>
-  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=7A4BF62D25F77B6E603B9FEE8537A60BE149787309E50EB2AAA5254FBDAD472F" target="_blank">
-    <img src="https://img.shields.io/badge/Oracle-Cloud_AI_Foundation-orange?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Certified" />
-  </a>
-  <img src="https://img.shields.io/badge/Cisco-Cybersecurity_Academy-blue?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Certification" />
+  <a href="https://www.credly.com/users/ankit-gupta.43ab5b64"><img src="https://img.shields.io/badge/API_Security-Fundamentals_--_Credly-red?style=for-the-badge&logo=credly&logoColor=white" alt="API Security Fundamentals" /></a>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=7A4BF62D25F77B6E603B9FEE8537A60BE149787309E50EB2AAA5254FBDAD472F"><img src="https://img.shields.io/badge/Oracle-Cloud_AI_Foundation-orange?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud AI Foundations" /></a>
+  <img src="https://img.shields.io/badge/Cisco-Cybersecurity_Academy-blue?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Cybersecurity" />
+</p>
+
+## 💻 Practice platforms
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/TryHackMe-Labs-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  <img src="https://img.shields.io/badge/HackTheBox-Machines-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox" />
 </p>
 
 ---
 
-## 💻 Coding Profiles Section
-
-<p align="center">
-  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Leetcode" /></a>
-  <a href="https://tryhackme.com"><img src="https://img.shields.io/badge/TryHackMe-Rank-FF0000?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
-  <a href="https://hackthebox.com"><img src="https://img.shields.io/badge/HackTheBox-Rank-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox" /></a>
-</p>
-
----
-
-## 📊 GitHub Analytics Section
+## 📊 GitHub analytics
 
 <div align="center">
   <table border="0" cellpadding="0" cellspacing="0">
@@ -228,98 +162,67 @@ I am a **Full-Stack Developer** and **Cybersecurity Researcher** focusing on bac
       <td align="center" valign="middle">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=hyperdargo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github">
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=hyperdargo&show_icons=true&theme=light&bg_color=ffffff&title_color=0066cc&text_color=1e293b&icon_color=00aaff&border_color=cbd5e1">
-          <img src="https://github-readme-stats.shion.dev/api?username=hyperdargo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" height="180">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=hyperdargo&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github">
+          <img src="https://github-readme-stats.shion.dev/api?username=hyperdargo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" height="180" alt="GitHub stats">
         </picture>
       </td>
       <td align="center" valign="middle">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=hyperdargo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true">
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hyperdargo&layout=compact&langs_count=8&theme=light&bg_color=ffffff&title_color=0066cc&text_color=1e293b&icon_color=00aaff&border_color=cbd5e1">
-          <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hyperdargo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=hyperdargo&layout=compact&langs_count=8&theme=default&hide_border=true">
+          <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hyperdargo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180" alt="Top languages">
         </picture>
       </td>
     </tr>
     <tr>
-      <td colspan="2" align="center" valign="middle" style="padding-top: 15px;">
+      <td colspan="2" align="center" valign="middle">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hyperdargo&theme=tokyonight&hide_border=true">
-          <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=hyperdargo&theme=light&background=ffffff&ring=0066cc&fire=00aaff&stroke=cbd5e1&currStreakLabel=1e293b">
-          <img src="https://streak-stats.demolab.com?user=hyperdargo&theme=tokyonight&hide_border=true" height="180">
+          <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=hyperdargo&theme=default&hide_border=true">
+          <img src="https://streak-stats.demolab.com?user=hyperdargo&theme=tokyonight&hide_border=true" height="180" alt="Contribution streak">
         </picture>
       </td>
     </tr>
   </table>
 </div>
 
----
-
-## 🏆 GitHub Achievements Section
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/quickdraw-default.png" alt="Quickdraw" width="85" height="85" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" alt="Pull Shark" width="85" height="85" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pair-extraordinaire-default.png" alt="Pair Extraordinaire" width="85" height="85" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/galaxy-brain-default.png" alt="Galaxy Brain" width="85" height="85" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/yolo-default.png" alt="YOLO" width="85" height="85" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/quickdraw-default.png" alt="Quickdraw" width="72" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" alt="Pull Shark" width="72" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pair-extraordinaire-default.png" alt="Pair Extraordinaire" width="72" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/galaxy-brain-default.png" alt="Galaxy Brain" width="72" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/yolo-default.png" alt="YOLO" width="72" />
 </div>
-
----
-
-## 📈 Contribution Activity Section
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hyperdargo&theme=github-dark&bg_color=08090a&color=00ff66&line=00f0ff&point=bd00ff&area=true&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hyperdargo&theme=github&bg_color=ffffff&color=0066cc&line=00aaff&point=7b2cbf&area=true&hide_border=true">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hyperdargo&theme=github&area=true" alt="Contribution Graph" width="100%">
-  </picture>
-</p>
-
----
-
-## 🐍 Contribution Snake Section
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hyperdargo/hyperdargo/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hyperdargo/hyperdargo/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/hyperdargo/hyperdargo/output/github-snake.svg" alt="Snake contribution animation" width="100%">
+    <img src="https://raw.githubusercontent.com/hyperdargo/hyperdargo/output/github-snake.svg" alt="Snake eating the contribution graph" width="100%">
   </picture>
 </p>
 
 ---
 
-## 🎯 Current Focus Section
+## 🎯 Current focus
 
 ```yaml
-Learning:
-  - Advanced Binary Decompilation
-  - LLM Prompt Injection Defenses
-Building:
-  - DTEmpire V2 Security Sandboxing
-  - Socket.IO examination dashboard
-Exploring:
-  - Local micro-LLM model quantization
-Open To:
-  - Pentesting collaborations
-  - Security engineering positions
+learning:   [advanced binary decompilation, LLM prompt-injection defenses]
+building:   [DTGym AI coach, PeriCore device support, DTEmpire v2 security sandboxing]
+exploring:  [local micro-LLM quantization, agentic dev workflows with Claude Code]
+open_to:    [pentesting collaborations, security engineering roles]
 ```
 
----
-
-## 💬 Connect Section
-- **Gmail:** `email@ankitgupta.com.np`
-- **LinkedIn:** [Ankit Gupta](https://www.linkedin.com/in/dargotamber/)
-- **GitHub:** [hyperdargo](https://github.com/hyperdargo)
-- **Portfolio:** [ankitgupta.com.np](https://ankitgupta.com.np)
-
----
+## 💬 Connect
 
 <p align="center">
-  <i>⚡ "The quieter you become, the more you are able to hear." ⚡</i>
+  <a href="mailto:email@ankitgupta.com.np"><img src="https://img.shields.io/badge/email@ankitgupta.com.np-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/dargotamber/"><img src="https://img.shields.io/badge/LinkedIn-Ankit_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ankitgupta.com.np"><img src="https://img.shields.io/badge/Portfolio-ankitgupta.com.np-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=100&section=footer" alt="Ankit Gupta Footer" width="100%" />
-</p>
+<p align="center"><i>⚡ "The quieter you become, the more you are able to hear." ⚡</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:22d3ee,100:7c3aed&height=110&section=footer" alt="" width="100%" />
+
+<sub>Project cards are generated by <a href="scripts/make_cards.py"><code>scripts/make_cards.py</code></a>.</sub>

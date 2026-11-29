@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" role="img" aria-label="DTGym: AI gym platform">
+<title>DTGym: AI gym platform</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#1E293B"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#10B981" stop-opacity="0"/><stop offset=".5" stop-color="#10B981"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#10B981" stop-opacity=".28"/><stop offset=".6" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="460" height="230" rx="16"/></clipPath>
+</defs>
+<style>
+  .title { font: 700 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; }
+  .sub   { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #10B981; }
+  .body  { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #CBD5E1; }
+  .tag   { font: 600 11px 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace; fill: #E2E8F0; }
+  .badge { font: 700 10.5px 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace; fill: #0F172A; letter-spacing: .5px; }
+  .sweep { animation: sweep 5s cubic-bezier(.65,0,.35,1) infinite; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+  @keyframes sweep { 0% { transform: translateX(-460px); } 60%,100% { transform: translateX(460px); } }
+  @keyframes pulse { 0%,100% { opacity: .35; transform: scale(1); } 50% { opacity: 0; transform: scale(1.6); } }
+  @media (prefers-reduced-motion: reduce) {
+    .sweep { animation: none; opacity: 0; } .pulse { animation: none; opacity: 0; }
+  }
+</style>
+<g clip-path="url(#c)">
+  <rect width="460" height="230" fill="url(#bg)"/>
+  <rect width="460" height="230" fill="url(#glow)"/>
+  <rect x="0" y="0" width="4" height="230" fill="#10B981"/>
+  <rect class="sweep" x="0" y="0" width="460" height="2" fill="url(#edge)"/>
+  <path d="M390 230 l70 -70 v70z" fill="#10B981" fill-opacity=".07"/>
+</g>
+<rect x=".5" y=".5" width="459" height="229" rx="15.5" fill="none" stroke="#334155"/>
+<g>
+  <text x="28" y="46" class="title">DTGym</text>
+  <text x="28" y="68" class="sub">AI gym platform</text>
+</g>
+<rect class="pulse" x="398" y="26" width="38" height="20" rx="10" fill="#10B981"/>
+<rect x="398" y="26" width="38" height="20" rx="10" fill="#10B981"/>
+<text x="417" y="40" text-anchor="middle" class="badge">NEW</text>
+<rect x="28" y="88" width="72" height="22" rx="11" fill="#10B981" fill-opacity=".14" stroke="#10B981" stroke-opacity=".55"/><text x="64" y="103" text-anchor="middle" class="tag">React 19</text><rect x="107.6" y="88" width="64" height="22" rx="11" fill="#10B981" fill-opacity=".14" stroke="#10B981" stroke-opacity=".55"/><text x="140" y="103" text-anchor="middle" class="tag">Fastify</text><rect x="180.0" y="88" width="57" height="22" rx="11" fill="#10B981" fill-opacity=".14" stroke="#10B981" stroke-opacity=".55"/><text x="209" y="103" text-anchor="middle" class="tag">Kotlin</text>
+<g><circle cx="34" cy="148" r="2.5" fill="#10B981"/><text x="44" y="152" class="body">AI coach that plans from the member&#x27;s real routine</text></g><g><circle cx="34" cy="170" r="2.5" fill="#10B981"/><text x="44" y="174" class="body">Check-ins, streaks, water goals, per-muscle videos</text></g><g><circle cx="34" cy="192" r="2.5" fill="#10B981"/><text x="44" y="196" class="body">Member site, admin dashboard and an Android app</text></g>
+</svg>
